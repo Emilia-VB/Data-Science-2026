@@ -25,5 +25,5 @@ The goal in this lesson is to explore hypothesis tests. Main topics covered are:
 The goal in this lesson is to explore image processing. Main topics covered are: reading, exploring, manipulation, convolution and morphology of images.
 
 ## Working with Text
-The goal in this lesson is to connect statistical concepts with Python. Main topics covered are: descriptive and inferential statistics, sampling methods, properties of statistical distributions, visualizing data, covariance and correlation and common misconceptions.
+The goal in this lesson is to explore text processing. Main topics covered are: preparation, frequency analysis, TF-IDF.
 
